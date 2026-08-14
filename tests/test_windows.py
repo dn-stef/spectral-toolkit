@@ -15,4 +15,4 @@ def test_matches_scipy():
 def test_hann_endpoints():
     N = 64
     hann_window = WINDOWS['hann'](N)
-    assert abs(hann_window[0]) < 1e-12 and abs(hann_window[-1]) < 1e-12, f"Endpoint values are non-zero"
+    assert abs(hann_window[0]) < 1e-12 and abs(hann_window[-1]) < 1e-12, "Endpoint values are non-zero"
