@@ -4,7 +4,6 @@ from spectral.spectrum import spectrum
 from spectral.spectrogram import spectrogram
 
 def make_chirp(fs=8000, T=2.0, f_start=200, f_end=3000):
-    """Linear FM chirp sweeping f_start to f_end over T seconds."""
     t = np.arange(int(fs * T)) / fs
     phase = 2 * np.pi * (f_start * t + (f_end - f_start) / (2 * T) * t**2)
     return np.cos(phase), t
